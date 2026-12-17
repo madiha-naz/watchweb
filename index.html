@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111416">
+  <meta name="description" content="Alberto Watch Company: considered timepieces, expert watch repair, and professional appraisals.">
+  <title>Alberto Watch Company | Time well spent</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/index.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Alberto Watch Company home">
+      <svg class="brand-mark" viewBox="0 0 42 42" aria-hidden="true">
+        <circle cx="21" cy="21" r="19" fill="none" stroke="currentColor"/>
+        <path d="M12 29 21 10l9 19M16 22h10" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="21" cy="21" r="2" fill="currentColor"/>
+      </svg>
+      <span>ALBERTO <small>WATCH COMPANY</small></span>
+    </a>
+
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+      <span class="sr-only">Toggle navigation</span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#technology">Technology</a>
+      <a href="#price-list">Price List</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#locator">Store Locator</a>
+      <a href="#support">Support</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact Us</a>
+      <a href="#site-map">Site Map</a>
+    </nav>
+
+    <div class="visitor-badge" title="Visits in this browser">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.7"/></svg>
+      <span><small>VISITS</small><strong id="visitor-count">1</strong></span>
+    </div>
+  </header>
+
+  <main id="app-main">
+    <section class="view is-active" id="home" data-view="home">
+      <div class="hero">
+        <img class="hero-image" src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&amp;fit=crop&amp;w=2000&amp;q=85" alt="" fetchpriority="high">
+        <div class="hero-shade"></div>
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> ALBERTO WATCH COMPANY · WATCHES &amp; SERVICE</p>
+          <h1>Time well<br><em>spent.</em></h1>
+          <p>Beautiful watches are made to be lived in. Find your next everyday favourite, or bring the one you love to people who know how to care for it.</p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#products">Explore the collection <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="#support">How can we help?</a>
+          </div>
+          <div class="hero-proof"><span>01</span> Independent expertise. Personal service. Since 1987.</div>
+        </div>
+        <div class="hero-caption"><span>THE ALBERTO EDIT</span><span>TIMELESS BY DESIGN</span></div>
+      </div>
+
+      <div class="brand-ribbon">
+        <span class="ribbon-label">A FEW NAMES WE LOVE</span>
+        <span class="brand-word rolex">ROLEX</span>
+        <span class="brand-word mk">MICHAEL KORS</span>
+        <span class="brand-word citizen">CITIZEN</span>
+        <span class="brand-word bulova">BULOVA</span>
+      </div>
+
+      <div class="home-services content-wrap">
+        <div class="section-intro">
+          <p class="eyebrow"><span></span> MORE THAN A WATCH STORE</p>
+          <h2>Good service is<br><em>always in style.</em></h2>
+          <p>Whether you are choosing something new or caring for a well-loved heirloom, there is a real person here ready to help.</p>
+        </div>
+        <div class="service-teasers">
+          <a class="service-teaser" href="#support"><span>01 / REPAIR</span><h3>Watch repair</h3><p>Thoughtful diagnosis and careful hands for the pieces you wear every day.</p><b aria-hidden="true">↗</b></a>
+          <a class="service-teaser" href="#support"><span>02 / APPRAISAL</span><h3>Appraisals</h3><p>Clear, considered valuations for insurance, estate, or peace of mind.</p><b aria-hidden="true">↗</b></a>
+          <a class="service-teaser" href="#products"><span>03 / RETAIL</span><h3>Find your next</h3><p>A carefully chosen collection, with honest advice to help you choose well.</p><b aria-hidden="true">↗</b></a>
+        </div>
+      </div>
+      <div class="home-quote"><span aria-hidden="true">“</span><p>The best watch is the one that becomes part of your story.</p><span>THE ALBERTO APPROACH</span></div>
+    </section>
+
+    <section class="view content-wrap" id="products" data-view="products" hidden>
+      <div class="page-heading">
+        <p class="eyebrow"><span></span> THE COLLECTION</p>
+        <h1>Find your <em>forever watch.</em></h1>
+        <p>From heritage icons to dependable everyday pieces, take your time. There is no wrong way to find the right one.</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filter products by category">
+        <button class="filter-button is-selected" type="button" data-filter="All" aria-pressed="true">All</button>
+        <button class="filter-button" type="button" data-filter="Luxury" aria-pressed="false">Luxury</button>
+        <button class="filter-button" type="button" data-filter="Vintage" aria-pressed="false">Vintage</button>
+        <button class="filter-button" type="button" data-filter="Smart Watches" aria-pressed="false">Smart Watches</button>
+        <button class="filter-button" type="button" data-filter="Wall/Desk Clocks" aria-pressed="false">Wall/Desk Clocks</button>
+      </div>
+      <p class="catalog-count" id="catalog-count" aria-live="polite"></p>
+      <div class="product-grid" id="product-grid"></div>
+      <p class="fine-print">Product descriptions and prices are sample educational content; availability, condition, and specifications should be confirmed with the store.</p>
+    </section>
+
+    <section class="view content-wrap" id="technology" data-view="technology" hidden>
+      <div class="page-heading">
+        <p class="eyebrow"><span></span> WHAT MAKES IT TICK</p>
+        <h1>Craft, with a little <em>magic.</em></h1>
+        <p>Inside every timepiece is a small world of thoughtful engineering. Here are a few of the movements and complications we love to talk about.</p>
+      </div>
+      <div class="tech-grid">
+        <article class="tech-card"><span class="tech-number">01</span><div class="tech-icon">◷</div><h2>Swiss automatic</h2><p>A finely balanced mechanical movement powered by the natural motion of your wrist. No battery, just an intricate assembly of springs, gears, and patient craftsmanship.</p><a href="#products" data-category-link="Luxury">Explore luxury watches <span>→</span></a></article>
+        <article class="tech-card"><span class="tech-number">02</span><div class="tech-icon">☼</div><h2>Eco-Drive solar</h2><p>Citizen's light-powered technology converts natural or indoor light into energy, storing it for reliable timekeeping even in the dark.</p><a href="#products">See Citizen Eco-Drive <span>→</span></a></article>
+        <article class="tech-card"><span class="tech-number">03</span><div class="tech-icon">⏱</div><h2>Chronograph</h2><p>A stopwatch built right into the watch. Independent subdials measure elapsed seconds, minutes, and hours while the main dial keeps time.</p><a href="#products">Browse chronographs <span>→</span></a></article>
+        <article class="tech-card"><span class="tech-number">04</span><div class="tech-icon">⌁</div><h2>Smart sensors</h2><p>A modern companion on your wrist, with connected notifications, activity tracking, and helpful health insights in a familiar watch form.</p><a href="#products" data-category-link="Smart Watches">Discover smart watches <span>→</span></a></article>
+      </div>
+      <p class="fine-print">Movement and feature descriptions are general examples and may vary by model and reference.</p>
+    </section>
+
+    <section class="view content-wrap" id="price-list" data-view="price-list" hidden>
+      <div class="page-heading">
+        <p class="eyebrow"><span></span> A CLEAR PLACE TO START</p>
+        <h1>Price <em>list.</em></h1>
+        <p>Browse our sample collection by model, brand, or category. Have a question about condition or availability? Just ask.</p>
+      </div>
+      <div class="table-tools">
+        <label class="search-field"><span class="sr-only">Search price list</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="price-search" type="search" placeholder="Search model, brand, category"></label>
+        <label class="sort-field"><span class="sr-only">Sort price list</span><select id="price-sort"><option value="featured">Featured order</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="name">Model name: A to Z</option></select></label>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">Model</th><th scope="col">Brand</th><th scope="col">Category</th><th scope="col">Sample price</th><th scope="col"><span class="sr-only">Details</span></th></tr></thead>
+          <tbody id="price-rows"></tbody>
+        </table>
+      </div>
+      <p class="fine-print">All prices shown are illustrative sample prices for this student project, not current offers or appraisals.</p>
+    </section>
+
+    <section class="view content-wrap" id="gallery" data-view="gallery" hidden>
+      <div class="page-heading">
+        <p class="eyebrow"><span></span> DETAILS WORTH NOTICING</p>
+        <h1>A closer <em>look.</em></h1>
+        <p>A few details from the collection and the careful work that happens behind the counter. Select a photograph to take a closer look.</p>
+      </div>
+      <div class="gallery-grid" id="gallery-grid">
+        <button class="gallery-item gallery-wide" type="button" data-image="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&amp;fit=crop&amp;w=1500&amp;q=85" data-caption="The quiet confidence of a classic dial"><img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" alt="Classic watch with a dark dial and metal bracelet" loading="lazy"><span>01 / TIMELESS FORM</span></button>
+        <button class="gallery-item" type="button" data-image="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" data-caption="A closer look at the details"><img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Close detail of a wristwatch" loading="lazy"><span>02 / THE DETAILS</span></button>
+        <button class="gallery-item" type="button" data-image="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" data-caption="A watch made to travel with you"><img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Wristwatch photographed in warm light" loading="lazy"><span>03 / BUILT TO WEAR</span></button>
+        <button class="gallery-item" type="button" data-image="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" data-caption="A well-made everyday classic"><img src="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Minimal wristwatch arranged on a dark surface" loading="lazy"><span>04 / EVERYDAY CLASSIC</span></button>
+        <button class="gallery-item gallery-wide" type="button" data-image="https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?auto=format&amp;fit=crop&amp;w=1500&amp;q=85" data-caption="A glimpse into the workbench"><img src="https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" alt="Watchmaker's tools and watch on a work surface" loading="lazy"><span>05 / AT THE WORKBENCH</span></button>
+        <button class="gallery-item" type="button" data-image="https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" data-caption="A thoughtful gift, kept for years"><img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Luxury watch detail with a polished metal case" loading="lazy"><span>06 / MADE TO KEEP</span></button>
+      </div>
+    </section>
+
+    <section class="view content-wrap" id="locator" data-view="locator" hidden>
+      <div class="page-heading">
+        <p class="eyebrow"><span></span> COME SAY HELLO</p>
+        <h1>Find us <em>nearby.</em></h1>
+        <p>Good conversations are better in person. Choose a showroom to see its hours and services. Location details below are demonstration placeholders.</p>
+      </div>
+      <div class="locator-layout">
+        <div class="store-list" id="store-list">
+          <button class="store-choice is-selected" type="button" data-store="flagship" aria-pressed="true"><span>01 / FLAGSHIP</span><strong>Alberto Flagship</strong><small>100 Example Avenue, New York, NY</small></button>
+          <button class="store-choice" type="button" data-store="brooklyn" aria-pressed="false"><span>02 / BROOKLYN</span><strong>Alberto Brooklyn</strong><small>25 Sample Street, Brooklyn, NY</small></button>
+          <button class="store-choice" type="button" data-store="westchester" aria-pressed="false"><span>03 / WESTCHESTER</span><strong>Alberto Westchester</strong><small>8 Placeholder Road, White Plains, NY</small></button>
+        </div>
+        <div class="map-placeholder" id="store-detail" aria-live="polite">
+          <div class="map-lines" aria-hidden="true"></div><span class="map-pin" aria-hidden="true">A</span>
+          <div class="map-info"><p class="eyebrow"><span></span> <span id="store-area">NEW YORK, NY</span></p><h2 id="store-name">Alberto Flagship</h2><p><span id="store-hours">100 Example Avenue, New York, NY · Mon–Sat, 10am–6pm</span><br><span id="store-services">Watch retail · Repair intake · Appraisals</span></p><a href="#contact">Ask for directions <span>→</span></a></div>
+          <small class="map-note">MAP PREVIEW · PLACEHOLDER</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="view content-wrap" id="support" data-view="support" hidden>
+      <div class="page-heading">
+        <p class="eyebrow"><span></span> HERE WHEN YOU NEED US</p>
+        <h1>Care for the <em>long run.</em></h1>
+        <p>Sometimes a watch needs a little attention. Tell us what is going on and our team will help you figure out a good next step.</p>
+      </div>
+      <div class="support-grid">
+        <article><span>01 / REPAIR</span><h2>Repair requests</h2><p>From a stopped watch to a strap that needs replacing, start with a few details. We will follow up about assessment and timing.</p></article>
+        <article><span>02 / APPRAISAL</span><h2>Appraisal bookings</h2><p>Book a conversation about an insurance, estate, or resale appraisal. Bring any paperwork or service history you have.</p></article>
+        <article><span>03 / WARRANTY</span><h2>Warranty guidance</h2><p>Warranty coverage depends on the maker, purchase date, and service history. Bring your receipt and warranty card so we can point you in the right direction.</p></article>
+      </div>
+      <form class="inquiry-form" id="service-form">
+        <div class="form-heading"><p class="eyebrow"><span></span> START A SERVICE REQUEST</p><h2>How can we <em>help?</em></h2></div>
+        <div class="form-grid">
+          <label>Your name<input name="name" autocomplete="name" required minlength="2" maxlength="80"></label>
+          <label>Email address<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+          <label>What do you need?
+            <select name="service" required><option value="">Choose a service</option><option>Watch repair</option><option>Appraisal booking</option><option>Warranty question</option><option>Something else</option></select>
+          </label>
+          <label class="form-wide">A few details<textarea name="message" rows="4" required minlength="10" maxlength="800" placeholder="Tell us the make, model, and what you have noticed."></textarea></label>
+        </div>
+        <p class="form-status" role="status" aria-live="polite"></p>
+        <button class="button button-gold" type="submit">Check request <span>→</span></button>
+        <p class="form-note">Demo form only: details are validated in your browser and are not sent or stored.</p>
+      </form>
+    </section>
+
+    <section class="view content-wrap" id="about" data-view="about" hidden>
+      <div class="about-layout">
+        <div class="about-image"><img src="https://images.unsplash.com/photo-1526045431048-f857369baa09?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Carefully arranged timepiece details in a watch shop" loading="lazy"><span>GOOD THINGS DESERVE GOOD CARE</span></div>
+        <div class="about-copy">
+          <p class="eyebrow"><span></span> A FAMILY OF WATCH PEOPLE</p>
+          <h1>We believe in<br><em>keeping time.</em></h1>
+          <p>Alberto Watch Company began with a simple idea: buying or caring for a watch should feel personal. We bring together a thoughtful selection of timepieces and the practical expertise to help keep them part of your life.</p>
+          <p>Our team loves a good story—where a watch came from, who wore it, and where it is going next. That curiosity shapes the way we sell, repair, and appraise every piece that comes through our door.</p>
+          <a class="button button-gold" href="#contact">Get to know us <span>↗</span></a>
+        </div>
+      </div>
+      <div class="about-values"><div><strong>01</strong><h2>Personal, always</h2><p>Real conversations, no pressure, and advice that starts with listening.</p></div><div><strong>02</strong><h2>Experience matters</h2><p>We take the time to understand the piece before suggesting what comes next.</p></div><div><strong>03</strong><h2>Here for the years</h2><p>A watch can mark a lifetime. We are here to help look after it.</p></div></div>
+    </section>
+
+    <section class="view content-wrap" id="contact" data-view="contact" hidden>
+      <div class="page-heading">
+        <p class="eyebrow"><span></span> GET IN TOUCH</p>
+        <h1>We'd love to <em>hear from you.</em></h1>
+        <p>Have a question about the collection, a repair, or an appraisal? Send us a note and we will be glad to help.</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-details">
+          <div><span>VISIT</span><p>100 Example Avenue<br>New York, NY 10001<br><small>Sample address for project demonstration</small></p></div>
+          <div><span>CALL</span><a href="tel:+12125550148">(212) 555-0148</a></div>
+          <div><span>EMAIL</span><a href="mailto:hello@albertowatch.example">hello@albertowatch.example</a></div>
+          <div><span>STORE HOURS</span><p>Monday–Saturday, 10am–6pm<br>Sunday, by appointment</p></div>
+        </div>
+        <form class="inquiry-form" id="contact-form">
+          <label>Your name<input name="name" autocomplete="name" required minlength="2" maxlength="80"></label>
+          <label>Email address<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+          <label>What can we help with?<select name="topic" required><option value="">Choose a topic</option><option>Shopping for a watch</option><option>Repair</option><option>Appraisal</option><option>Store information</option><option>Other</option></select></label>
+          <label>Your message<textarea name="message" rows="5" required minlength="10" maxlength="1000"></textarea></label>
+          <p class="form-status" role="status" aria-live="polite"></p>
+          <button class="button button-gold" type="submit">Review message <span>→</span></button>
+          <p class="form-note">This frontend demo validates your message locally. It does not send or store personal information.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="view content-wrap" id="site-map" data-view="site-map" hidden>
+      <div class="page-heading">
+        <p class="eyebrow"><span></span> FIND YOUR WAY</p>
+        <h1>Site <em>map.</em></h1>
+        <p>Every corner of Alberto Watch Company, one click away.</p>
+      </div>
+      <div class="sitemap-grid">
+        <div><h2>Explore</h2><a href="#home">Home</a><a href="#products">All products</a><a href="#technology">Watch technology</a><a href="#price-list">Price list</a><a href="#gallery">Gallery</a></div>
+        <div><h2>Shop by category</h2><a href="#products" data-category-link="Luxury">Luxury watches</a><a href="#products" data-category-link="Vintage">Vintage watches</a><a href="#products" data-category-link="Smart Watches">Smart watches</a><a href="#products" data-category-link="Wall/Desk Clocks">Wall and desk clocks</a></div>
+        <div><h2>We're here to help</h2><a href="#locator">Store locator</a><a href="#support">Repair and appraisal support</a><a href="#support">Warranty guidance</a><a href="#about">About Alberto</a><a href="#contact">Contact us</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="brand" href="#home"><svg class="brand-mark" viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="19" fill="none" stroke="currentColor"/><path d="M12 29 21 10l9 19M16 22h10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>ALBERTO <small>WATCH COMPANY</small></span></a>
+      <p>Good watches. Good people. Good time.</p>
+      <a href="#site-map">Explore the site map <span>↗</span></a>
+    </div>
+    <nav class="footer-map-links" aria-label="Footer site map">
+      <a href="#home">Home</a><a href="#products">Products</a><a href="#technology">Technology</a><a href="#price-list">Price List</a><a href="#gallery">Gallery</a><a href="#locator">Store Locator</a><a href="#support">Support</a><a href="#about">About Us</a><a href="#contact">Contact Us</a><a href="#site-map">Site Map</a>
+      <a href="#products" data-category-link="Luxury">Luxury</a><a href="#products" data-category-link="Vintage">Vintage</a><a href="#products" data-category-link="Smart Watches">Smart Watches</a><a href="#products" data-category-link="Wall/Desk Clocks">Wall/Desk Clocks</a>
+    </nav>
+    <div class="footer-bottom"><span>© <span id="current-year"></span> Alberto Watch Company · Student project demo</span><span>Prices, locations, and contact details are illustrative placeholders.</span><a href="#contact">Say hello</a></div>
+  </footer>
+
+  <div class="ticker" aria-label="Live date, time, and location">
+    <div class="ticker-time"><span class="live-dot"></span><span id="live-clock">Loading time…</span></div>
+    <div class="ticker-window"><div class="ticker-track"><span>ALBERTO WATCH COMPANY <b>✦</b> TIME WELL SPENT <b>✦</b> WATCHES WORTH KEEPING <b>✦</b> PERSONAL SERVICE, ALWAYS <b>✦</b> </span><span aria-hidden="true">ALBERTO WATCH COMPANY <b>✦</b> TIME WELL SPENT <b>✦</b> WATCHES WORTH KEEPING <b>✦</b> PERSONAL SERVICE, ALWAYS <b>✦</b> </span></div></div>
+    <button class="location-button" id="location-button" type="button"><span aria-hidden="true">⌖</span> <span id="location-text">Enable location</span></button>
+  </div>
+
+  <div class="modal" id="product-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" aria-label="Close product details" data-close-modal>×</button>
+      <div id="modal-content"></div>
+    </section>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery photo preview" aria-hidden="true">
+    <button class="lightbox-close" type="button" aria-label="Close photo" data-close-lightbox>×</button>
+    <figure><img id="lightbox-image" src="" alt=""><figcaption id="lightbox-caption"></figcaption></figure>
+  </div>
+</body>
+</html>
